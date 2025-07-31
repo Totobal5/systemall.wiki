@@ -14,7 +14,8 @@ Para usar Systemall de manera efectiva, es importante entender sus tres concepto
 ## Módulos del Sistema
 La librería está dividida en varios subsistemas interconectados. Cada uno tiene su propia página de documentación detallada:
 
-* [[Módulo Core|Core]]: Contiene los componentes base de la librería, como Mall, MallIterator y el sistema de Broadcast.
+* [[Módulo Core|Core]]: Contiene los componentes base de la librería, como `Mall`, `MallIterator` y el sistema de Broadcast.
+* [[Módulo Component|Component]]: Contiene los templates de Stats, Slots y States usados por `PartyEntity`
 * [[Módulo Party|Party]]: Gestiona todo lo relacionado con las entidades, incluyendo Stats, Slots, States y los PartyGroup.
 * [[Módulo Pocket|Pocket]]: Administra los objetos (PocketItem) y los inventarios (PocketBag).
 * [[Módulo Dark|Dark]]: Define la lógica de las habilidades, con Commands (comandos) y Effects (efectos).
