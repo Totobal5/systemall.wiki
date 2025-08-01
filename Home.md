@@ -47,4 +47,4 @@ wate_start_battle("ENCOUNTER_FOREST_01", player_group);
 
 ### Referencias
 * [[Referencia de Eventos de Systemall]]: Una lista detallada de todos los eventos disponibles, sus parámetros y su contexto de ejecución.
-* [[Ejemplos de Componentes Systemall (JSON)|Ejemplos de JSON]]: Una guía de referencia rápida con ejemplos para cada tipo de archivo de datos.
+* [[Ejemplos de Componentes Systemall (JSON)|Ejemplos JSON]]: Una guía de referencia rápida con ejemplos para cada tipo de archivo de datos.
