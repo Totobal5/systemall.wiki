@@ -96,3 +96,6 @@ Los estados definen los efectos alterados, tanto positivos (buffs) como negativo
 | iterator | Struct | Configuración de un MallIterator para controlar la duración del estado. |
 | event_* | String | Llaves que apuntan a funciones GML para definir el comportamiento del estado. (ver la [[Referencia de Eventos de Systemall]]). |
 
+## Referencias
+* [[Referencia de Eventos de Systemall]]: Una lista detallada de todos los eventos disponibles, sus parámetros y su contexto de ejecución.
+* [[Ejemplos de Componentes Systemall (JSON)|Ejemplos JSON]]: Una guía de referencia rápida con ejemplos para cada tipo de archivo de datos.
